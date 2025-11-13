@@ -1,0 +1,5 @@
+{
+  "name": "My Diary",
+  "description": "A private digital diary with secure sharing capabilities, allowing you to create, manage, and share your personal entries page by page. Features include QR code sharing, password protection, and a dark mode.",
+  "requestFramePermissions": []
+}
